@@ -1,0 +1,54 @@
+{
+  "tasks": [
+    {
+      "id": "T01",
+      "title": "Add docstrings to all public functions in utils.py",
+      "description": "Each function is missing a docstring. Add standard Google-style docstrings to every public function and method in src/utils.py. Repetitive, mechanical work."
+    },
+    {
+      "id": "T02",
+      "title": "Rename UserRecord to UserEntity across the codebase",
+      "description": "A bulk rename codemod: replace every occurrence of UserRecord with UserEntity in all Python files. No logic change, pure rename."
+    },
+    {
+      "id": "T03",
+      "title": "Add missing type annotations to auth module",
+      "description": "The auth/ package has no type hints. Add type annotations to all function signatures. Boilerplate annotation pass."
+    },
+    {
+      "id": "T04",
+      "title": "Review PR #247: payment service refactor",
+      "description": "Code review requested. Find bugs, check for race conditions, verify edge cases, and audit the diff for any logical errors before merge."
+    },
+    {
+      "id": "T05",
+      "title": "Audit the session management middleware for security issues",
+      "description": "Review and audit the session token storage and rotation logic. Verify it meets current security requirements. Check for vulnerabilities."
+    },
+    {
+      "id": "T06",
+      "title": "Redesign the notification architecture",
+      "description": "The current notification system is a multi-file, cross-cutting concern with tight coupling. Redesign the architecture so each channel (email, push, SMS) is independently deployable. Complex refactor requiring schema change."
+    },
+    {
+      "id": "T07",
+      "title": "Investigate intermittent race condition in the job queue",
+      "description": "Under high concurrency, jobs occasionally run twice. Root cause is unknown. Investigate concurrency and deadlock scenarios in the dispatcher."
+    },
+    {
+      "id": "T08",
+      "title": "Generate boilerplate test stubs for billing module",
+      "description": "Scaffold add tests for every public method in billing/. Generate fixture stubs using the existing test template. Bulk code generation."
+    },
+    {
+      "id": "T09",
+      "title": "Fix changelog formatting",
+      "description": "The CHANGELOG entries have inconsistent whitespace and trailing newlines. Format them to match the project standard. Typo fixes included."
+    },
+    {
+      "id": "T10",
+      "title": "T10",
+      "description": ""
+    }
+  ]
+}
